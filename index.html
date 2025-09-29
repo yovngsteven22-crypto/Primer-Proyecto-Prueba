@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Personal</title>
+  <!-- Vinculamos el CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Vinculamos el JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+  <!-- 🔹 Encabezado y menú de navegación -->
+  <header>
+    <nav class="menu">
+      <h1>🌐 Mi Web</h1>
+      <ul>
+        <li><a href="#acerca">Acerca de mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🔹 Contenido principal -->
+  <main id="seccion-principal">
+
+    <!-- Sección Acerca de mí -->
+    <section id="acerca" class="seccion-1">
+      <div class="acerca-de">
+        <h2>👋 Acerca de mí</h2>
+        <p class="parrafo1">¡Bienvenido a mi página! Aquí aprenderás más sobre mí.</p>
+        <p class="parrafo2">
+          Me llamo <strong>Estiven Hernandez</strong>, vivo en <strong>Soledad</strong> y me apasiona 
+          <em>lo que quieras contar de ti</em>. 🚀
+        </p>
+      </div>
+      <div class="acerca-imagen">
+        <!-- Cambia esta imagen por una tuya -->
+        <img src="img/hero-img.png" alt="Foto personal">
+      </div>
+    </section>
+
+      
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="seccion-3">
+      <h2>📩 Contáctame</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Estiven Hernandez" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="yovngsteven22@gmail.com" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- 🔹 Pie de página -->
+  <footer>
+    <h3>🙌 Gracias por visitar mi página</h3>
+    <p>© 2025 - Mi Web Personal</p>
+  </footer>
+
+</body>
+</html>
